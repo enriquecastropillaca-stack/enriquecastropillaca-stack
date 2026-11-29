@@ -1,31 +1,29 @@
-# 👋 ¡Hola! Soy Enrique Castro
+# 🛡️ ¡Hola! Soy Enrique Castro
 
-```cpp
-#include <iostream>
-using namespace std;
-
-int main() {
-    cout << "Aprendiendo C++ y construyendo mis primeros proyectos 💻" << endl;
-    return 0;
-}
+```bash
+┌──(enrique㉿sec)-[~]
+└─\$ cat status.txt
+> Objetivo: Ciberseguridad & Seguridad Informática
+> Etapa actual: Construyendo bases sólidas en programación (C++)
+> Mentalidad: Entender cómo funcionan los sistemas por dentro para protegerlos
 ```
 
-### 🚀 Sobre mí
-* 🌱 Actualmente estoy estudiando lógica de programación y fundamentos en **C++**.
-* 💻 Practicando control de versiones con **Git y GitHub**.
-* 🎯 **Meta actual:** Dominar las bases de la programación y crear mis primeras herramientas.
+### 🎯 Sobre mí
+* 🔐 Apasionado por la **ciberseguridad** y el funcionamiento interno de los sistemas operativos y redes.
+* 💻 Actualmente aprendiendo programación en **C++**, clave para entender la memoria y el bajo nivel.
+* 📂 Documentando mi progreso, prácticas y laboratorios con **Git y GitHub**.
 
 ---
 
-### 🛠️ Tecnologías y herramientas
+### 🧭 Hoja de ruta actual
 
-| Lenguaje / Herramienta | Nivel actual | Enfoque |
+| Área | Estado | Enfoque |
 | :--- | :--- | :--- |
-| **C++** | 🟢 Aprendiendo | Variables, estructuras de control y lógica |
-| **Visual Studio Code** | 🟢 Uso diario | Edición, compilación y depuración |
-| **Git & GitHub** | 🟢 Uso diario | Control de versiones y portafolio |
+| **Fundamentos de C++** | 🟢 En curso | Lógica, manejo de memoria y estructuras básicas |
+| **Git & GitHub** | 🟢 En curso | Control de versiones y documentación |
+| **Linux & Terminal** | 🟡 Próximo paso | Comandos básicos, permisos y administración |
+| **Redes & Protocolos** | 🟡 Próximo paso | TCP/IP, modelo OSI y análisis de tráfico |
 
 ---
 
-### 📌 Estado actual
-> *"Cada línea de código cuenta. Paso a paso construyendo mi camino en la tecnología."*
+> *"Para asegurar un sistema, primero hay que entender cómo está construido."*
