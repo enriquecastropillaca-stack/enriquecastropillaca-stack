@@ -1,22 +1,31 @@
-<div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</div>
+# 👋 ¡Hola! Soy Enrique Castro
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Aprendiendo C++ y construyendo mis primeros proyectos 💻" << endl;
+    return 0;
+}
+```
 
 ### 🚀 Sobre mí
-* 🌱 Actualmente estoy aprendiendo lógica de programación y fundamentos en **C++**.
+* 🌱 Actualmente estoy estudiando lógica de programación y fundamentos en **C++**.
 * 💻 Practicando control de versiones con **Git y GitHub**.
-* 🎯 Meta actual: Dominar las bases de la programación y crear mis primeras herramientas.
+* 🎯 **Meta actual:** Dominar las bases de la programación y crear mis primeras herramientas.
 
-### 🛠️ Tecnologías que estoy aprendiendo
-<p>
-  <img src="https://shields.io" alt="C++" />
-  <img src="https://shields.io" alt="VS Code" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="GitHub" />
-</p>
+---
 
-### 📊 Mis estadísticas en GitHub
-<div align="center">
-  <img height="160em" src="https://vercel.app"/>
-  <img height="160em" src="https://vercel.app"/>
-</div>
+### 🛠️ Tecnologías y herramientas
+
+| Lenguaje / Herramienta | Nivel actual | Enfoque |
+| :--- | :--- | :--- |
+| **C++** | 🟢 Aprendiendo | Variables, estructuras de control y lógica |
+| **Visual Studio Code** | 🟢 Uso diario | Edición, compilación y depuración |
+| **Git & GitHub** | 🟢 Uso diario | Control de versiones y portafolio |
+
+---
+
+### 📌 Estado actual
+> *"Cada línea de código cuenta. Paso a paso construyendo mi camino en la tecnología."*
